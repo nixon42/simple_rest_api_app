@@ -1,0 +1,95 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+
+# Virtual environments
+.env
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Python testing / coverage
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+htmlcov/
+.nox/
+.mypy_cache/
+
+# Django
+*.log
+local_settings.py
+media/
+staticfiles/
+# If you collect static into "static/" during build, uncomment:
+# static/
+
+# Django migrations (usually tracked; uncomment to ignore if you prefer)
+# */migrations/*.py
+# */migrations/*.pyc
+# */migrations/__pycache__/
+
+# Celery
+celerybeat-schedule
+celerybeat-schedule.db
+
+# Logs / runtime files
+*.pid
+*.pid.lock
+
+# Node / frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage / reports
+coverage.xml
+*.cover
+*.coveragerc
+
+# Docker
+docker-compose.override.yml
+docker-compose.local.yml
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets / environment overrides
+.env.*
+secrets.json
+credentials.json
