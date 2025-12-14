@@ -1,6 +1,6 @@
 # 🌸 Kelompok 2 — Sistem Cerdas (Tugas 6)
 
-Aplikasi prediksi spesies bunga Iris: backend Django REST Framework (DRF) yang menyajikan CRUD untuk log prediksi, dan frontend Streamlit untuk interaksi pengguna. Model ML yang digunakan: KNN (k=3) dilatih pada Iris dataset dan disimpan sebagai file pickle.
+Aplikasi prediksi spesies bunga Iris: backend Django REST Framework (DRF) yang menyajikan CRUD untuk log prediksi, dan frontend Streamlit untuk interaksi pengguna. Model ML yang digunakan: KNN dilatih pada Iris dataset dan disimpan sebagai file pickle.
 
 ---
 
@@ -24,7 +24,7 @@ Aplikasi prediksi spesies bunga Iris: backend Django REST Framework (DRF) yang m
 ---
 
 ## Struktur proyek (singkat)
-- train_model/ — skrip & keluaran model (iris_model_knn.pkl, iris_species_names.pkl)
+- train_model/ — skrip & keluaran model
 - rest_backend/ — aplikasi Django + DRF (API)
 - streamlit_frontend/ — UI Streamlit (API client)
 

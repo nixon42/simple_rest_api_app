@@ -1,9 +1,12 @@
-# 🌸 Kelompok 2 — Sistem Cerdas (Tugas 6)
+# 🌸 Kelompok 2 — Sistem Cerdas (UAS)
 
-Melatih model KNN pada dataset Iris dan mengekspor model hasil pelatihan ke file pickle (.pkl).
+Melatih model pada dataset Internet service shurn dan mengekspor model hasil pelatihan ke file pickle (.pkl).
 
-## Ringkasan
-Model KNN dilatih menggunakan dataset Iris, kemudian disimpan untuk keperluan inferensi atau evaluasi selanjutnya.
+## DT Hyperparamter
+```KNeighborsClassifier(algorithm='ball_tree', metric='cityblock', n_neighbors=7, weights='distance'```
+
+## Hasil Pelatihan dengan CV 10 Fold
+10-fold CV accuracy: 0.8570 ± 0.0025
 
 ## Anggota
 | Nama | NIM |
